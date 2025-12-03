@@ -1,5 +1,5 @@
 /*-------------------------------- Constants --------------------------------*/
-// No constants needed for this basic implementation
+
 
 /*-------------------------------- Variables --------------------------------*/
 let currentNumber = '0';
@@ -13,15 +13,23 @@ const calculator = document.querySelector('#calculator');
 const display = document.getElementById('display');
 
 /*----------------------------- Event Listeners -----------------------------*/
-// Individual button event listeners (if using forEach approach)
+
 buttons.forEach(function(button) {
     button.addEventListener('click', function(event) {
-        const buttonValue = event.target.innerText;
-        console.log(`Button clicked: "${buttonValue}"`);
+       
+        console.log(event.target.innerText);
+
+        if (event.target.classList.contains('number')) {
+         
+        } else if (event.target.classList.contains('operator')) {
+         
+        } else if (event.target.classList.contains('equals')) {
+           
+        }
     });
 });
 
-// Event delegation approach - single listener on parent
+
 calculator.addEventListener('click', (event) => {
     console.log(event.target.innerText);
     
@@ -139,3 +147,12 @@ function updateDisplay() {
         display.textContent = currentNumber;
     }
 }
+
+
+
+
+
+
+
+
+
